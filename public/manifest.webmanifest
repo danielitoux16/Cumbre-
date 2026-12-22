@@ -1,0 +1,12 @@
+{
+  "name": "Cumbre",
+  "short_name": "Cumbre",
+  "description": "Juego 2D isométrico de precisión y ritmo. Apila bloques, completa retos diarios y escala hasta las estrellas.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#162130",
+  "theme_color": "#162130",
+  "lang": "es",
+  "categories": ["games", "entertainment"]
+}

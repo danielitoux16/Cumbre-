@@ -1,0 +1,6 @@
+{
+  "name": "Cumbre",
+  "description": "Juego 2D isométrico de precisión y ritmo: apila bloques al instante, encadena perfectos y supera tu récord hasta las estrellas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
